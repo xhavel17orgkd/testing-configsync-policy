@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: welcome
+  namespace: config-sync-demo
+data:
+  message: "Managed by Config Sync from the s65 branch."
